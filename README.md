@@ -4,11 +4,13 @@ RiceCore is a customizable desktop for Windows 11 that runs alongside Explorer. 
 
 ## Screenshots
 
-![Dark setup](https://raw.githubusercontent.com/arddu/RiceCore-Public/077b01c98565e7fdd178b2e3577a0646cb2f78e0/screenshots/dark.jpg)
+Click any screenshot to open the full-size image.
 
-![Playing cards setup](screenshots/cards.jpg)
+[![Dark setup](https://raw.githubusercontent.com/arddu/RiceCore-Public/077b01c98565e7fdd178b2e3577a0646cb2f78e0/screenshots/dark.jpg)](https://raw.githubusercontent.com/arddu/RiceCore-Public/077b01c98565e7fdd178b2e3577a0646cb2f78e0/screenshots/dark.jpg)
 
-![Sci-fi setup](screenshots/scifi.jpg)
+[![Playing cards setup](screenshots/cards.jpg)](https://raw.githubusercontent.com/arddu/RiceCore-Public/main/screenshots/cards.jpg)
+
+[![Sci-fi setup](screenshots/scifi.jpg)](https://raw.githubusercontent.com/arddu/RiceCore-Public/main/screenshots/scifi.jpg)
 
 ## What you can do
 
