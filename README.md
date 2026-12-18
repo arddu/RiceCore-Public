@@ -8,9 +8,9 @@ Click any screenshot to open the full-size image.
 
 [![Dark setup](https://raw.githubusercontent.com/arddu/RiceCore-Public/077b01c98565e7fdd178b2e3577a0646cb2f78e0/screenshots/dark.jpg)](https://raw.githubusercontent.com/arddu/RiceCore-Public/077b01c98565e7fdd178b2e3577a0646cb2f78e0/screenshots/dark.jpg)
 
-[![Playing cards setup](screenshots/cards.jpg)](https://raw.githubusercontent.com/arddu/RiceCore-Public/main/screenshots/cards.jpg)
+[![Playing cards setup](https://raw.githubusercontent.com/arddu/RiceCore-Public/743757069bdac69e71bc92875619bb13f6c67d3e/screenshots/cards.jpg)](https://raw.githubusercontent.com/arddu/RiceCore-Public/743757069bdac69e71bc92875619bb13f6c67d3e/screenshots/cards.jpg)
 
-[![Sci-fi setup](screenshots/scifi.jpg)](https://raw.githubusercontent.com/arddu/RiceCore-Public/main/screenshots/scifi.jpg)
+[![Sci-fi setup](https://raw.githubusercontent.com/arddu/RiceCore-Public/743757069bdac69e71bc92875619bb13f6c67d3e/screenshots/scifi.jpg)](https://raw.githubusercontent.com/arddu/RiceCore-Public/743757069bdac69e71bc92875619bb13f6c67d3e/screenshots/scifi.jpg)
 
 ## What you can do
 
